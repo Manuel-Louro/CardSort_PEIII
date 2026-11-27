@@ -2,16 +2,14 @@
 
 Este documento acompanha `CardSorting_Script_Final.R` e explica o que cada secção faz e as decisões usadas. A análise parte das respostas do Maze, calcula como os cartões foram agrupados e cria uma proposta plana para apoiar a preparação do tree test. A proposta não é um menu final: os grupos e os seus nomes devem ser revistos.
 
-## pacotes
+## librarys
 
-Carrega os pacotes usados no resto do script:
-
-- `dplyr` para filtrar, resumir e juntar tabelas;
-- `readr` para ler e escrever CSVs;
-- `tidyr` para transformar dados, sobretudo no mapa de coocorrências;
-- `stringdist` para comparar nomes de categorias;
-- `cluster` para calcular a silhouette;
-- `ggplot2` para criar gráficos.
+- `dplyr` 
+- `readr` 
+- `tidyr` 
+- `stringdist` para comparar nomes de categorias
+- `cluster` 
+- `ggplot2` 
 
 ## ler ficheiros
 
